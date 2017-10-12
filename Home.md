@@ -40,10 +40,11 @@ class Program
 				return;
 			}
 			ISession session = context.GetSession();			
-			if (session == null) 
+			if (session != null) 
 			{                    
-				SendForbidden(context);				
-			}			
+				return;
+			}
+			SendForbidden(context);	
 		}
 		catch (Exception ex)
 		{
