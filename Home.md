@@ -1,12 +1,12 @@
 # What is it for?
-A simple server side session mechanism, I needed when working with the [grapevine rest library](https://github.com/sukona/Grapevine).
+A simple server side session mechanism, I needed it when working with the [grapevine rest library](https://github.com/sukona/Grapevine).
 
 # How to use it?
 Include source/library to your project. Use octopus.http.session namespace and start working with SessionManager class.
 If you need help see source comments in SessionManager.cs and ISession.cs files.
 
 # Howto use it with grapevine?
-Use context extension methods.
+Add octopus.http.session.grapevine library to your project and use octopus.http.session.grapevine namespace. Next use context extension methods in your source code.
 
 With grapewine, you can get a session from a context object using the GetSession() extension method ...
 
